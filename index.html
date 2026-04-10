@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Happy Birthday Senna! ❤️</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+  </head>
+  <body>
+    <div class="bg-animation" id="bgAnimation"></div>
+
+    <audio id="bgMusic" loop>
+      <source
+        src="Shane Filan - Beautiful In White (Official Video).mp3"
+        type="audio/mpeg"
+      />
+      Browser kamu tidak mendukung pemutar musik.
+    </audio>
+
+    <div class="container" id="mainCard">
+      <div id="step1" class="step">
+        <h1 class="puffy-text">Halo Senna ❤️</h1>
+        <div id="typewriter-text" class="cute-p"></div>
+        <button class="btn-primary puffy-btn" onclick="lanjut(2)">
+          Ada apa yaa? 😍
+        </button>
+      </div>
+
+      <div id="step2" class="step hidden">
+        <h1 class="puffy-text">Ada yang mulai legal nih! 🎂</h1>
+        <p class="cute-p">Karena hari ini spesial, aku mau kasih sesuatu...</p>
+        <p class="cute-p">Tapi kamu mau kado nggak?</p>
+        <div class="btn-group">
+          <button id="btnYa" class="btn-primary" onclick="mulaiGame()">
+            MAU! ✨
+          </button>
+          <button
+            id="btnGa"
+            class="btn-secondary"
+            onmouseover="lari()"
+            onclick="lari()"
+          >
+            Enggak
+          </button>
+        </div>
+      </div>
+
+      <div id="stepGame" class="step hidden">
+        <h1 class="puffy-text">Eitsss Main Game Dulu 🎮</h1>
+        <p class="cute-p">Cocokkan 3 pasang kartu dulu buat buka kadonya!</p>
+        <div class="memory-game" id="gameBoard"></div>
+      </div>
+
+      <div id="step3" class="step hidden">
+        <h1 class="puffy-text">Yeeaaaay! 🥳🎉</h1>
+
+        <div class="slider-container">
+          <div class="slider-wrapper" id="sliderWrapper">
+            <img src="Sena1.jpeg" alt="Foto 3" class="slide-item" />
+            <img src="Sena2.jpeg" alt="Foto 1" class="slide-item" />
+            <img src="Sena3.jpeg" alt="Foto 2" class="slide-item" />
+            <img src="Sena1.jpeg" alt="Foto 3" class="slide-item" />
+            <img src="Sena2.jpeg" alt="Foto 1" class="slide-item" />
+          </div>
+        </div>
+
+        <div class="final-wishes">
+          <h2 class="puffy-text">Happy Birthday, Senna!</h2>
+          <p class="cute-p">
+            "Im really lucky to have you. I hope this year treats you so well,
+            brings you happiness, and everything you have been wishing for. You
+            deserve all the good things"
+          </p>
+          <p class="cute-p">I love you to the moon and back! ❤️❤️❤️</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

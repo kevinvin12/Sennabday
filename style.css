@@ -1,0 +1,176 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe4e1 0%, #ffc0cb 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px 20px;
+    border-radius: 30px;
+    box-shadow: 0 15px 35px rgba(255, 105, 180, 0.2);
+    z-index: 10;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    border: 3px solid #ffb6c1;
+}
+
+.puffy-text {
+    color: #ff4d6d;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.cute-p {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #555;
+    line-height: 1.4;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Tombol */
+.btn-group {
+    margin-top: 20px;
+    position: relative;
+    height: 100px;
+    width: 100%;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #ff4d6d;
+    color: white;
+    box-shadow: 0 5px 15px rgba(255, 77, 109, 0.3);
+}
+
+.btn-secondary {
+    background: #eee;
+    color: #777;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* GAME BOARD */
+.memory-game {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 20px auto;
+}
+
+.memory-card {
+    height: 80px;
+    background: #ffb6c1;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+}
+
+.memory-card.flip {
+    transform: rotateY(180deg);
+    background: white;
+}
+
+.memory-card span {
+    font-size: 2rem;
+    display: none;
+    transform: rotateY(180deg);
+}
+
+.memory-card.flip span {
+    display: block;
+}
+
+/* SLIDER */
+.slider-container {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 15px;
+    margin: 20px 0;
+    border: 4px solid #fff;
+    background: #ffe4e1;
+}
+
+.slider-wrapper {
+    display: flex;
+    width: 500%;
+    height: 100%;
+    transform: translateX(-20%);
+    /* Mulai di Foto 1 Asli */
+}
+
+.slide-item {
+    width: 20%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ANIMASI LATAR */
+.bg-animation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.falling-element {
+    position: absolute;
+    top: -10%;
+    font-size: 20px;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+/* RESPONSIVE LAYAR KECIL */
+@media (max-width: 400px) {
+    .puffy-text {
+        font-size: 1.2rem;
+    }
+
+    .memory-card {
+        height: 70px;
+    }
+
+    .slider-container {
+        height: 180px;
+    }
+}
